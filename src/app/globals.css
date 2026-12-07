@@ -49,8 +49,9 @@
   --color-series-3: #c47a1a;
   --color-series-4: #8a5cc2;
 
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
-  --font-arabic: "Noto Kufi Arabic", "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+  --font-sans: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Bricolage Grotesque Variable", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+  --font-arabic-display: "Amiri", "IBM Plex Sans Arabic", "Bricolage Grotesque Variable", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --radius-card: 1rem;
@@ -87,6 +88,13 @@ body {
 html[lang="ar"] body {
   font-family: var(--font-arabic);
 }
+/* Arabic headings in Amiri: no letter-spacing (it breaks joined script) and room for its tall marks */
+html[lang="ar"] :is(h1, h2, h3) {
+  font-family: var(--font-arabic-display);
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+html[lang="ar"] h1 { font-weight: 700; }
 
 :focus-visible {
   outline: 3px solid var(--color-frost-400);

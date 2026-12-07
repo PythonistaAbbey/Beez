@@ -1,5 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
+// Typography shared with EDIA: Bricolage Grotesque (Latin), IBM Plex Sans Arabic (Arabic text), Amiri (Arabic headings).
+// Self-hosted via Fontsource so it works offline, in the static export and on GitHub Pages.
+import "@fontsource-variable/bricolage-grotesque";
+import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
+import "@fontsource/amiri/arabic-400.css";
+import "@fontsource/amiri/arabic-700.css";
 import "../globals.css";
 import { getDict, isLocale, LOCALES } from "@/lib/i18n";
 import { DemoBanner } from "@/components/site/DemoBanner";
