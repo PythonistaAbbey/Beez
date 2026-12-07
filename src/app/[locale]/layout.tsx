@@ -14,6 +14,7 @@ import { getDict, isLocale, LOCALES } from "@/lib/i18n";
 import { DemoBanner } from "@/components/site/DemoBanner";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { Interactions } from "@/components/ui/Interactions";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -45,6 +46,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <SiteHeader t={t} locale={locale} />
         <main id="main" tabIndex={-1} className="outline-none">{children}</main>
         <SiteFooter t={t} locale={locale} />
+        <Interactions />
       </body>
     </html>
   );
