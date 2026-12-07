@@ -91,7 +91,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <ul className="grid gap-4 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-4">
               {t.home.proof.map((p) => (
                 <li key={p.v} className="lift rounded-2xl p-5 glass-card">
-                  <p className="text-2xl font-bold text-navy-800">{p.k}</p>
+                  <p className="text-gradient text-3xl font-bold">{p.k}</p>
                   <p className="mt-1 text-sm text-steel-700">{p.v}</p>
                   <div className="mt-3"><SourceLink src={p.src} label={t.common.source} /></div>
                 </li>
